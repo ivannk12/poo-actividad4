@@ -1,0 +1,5 @@
+Linea 1: archivo de prueba para la Actividad 4.
+Linea 2: lectura de archivos de texto en Java.
+Linea 3: se usa FileInputStream, InputStreamReader y BufferedReader.
+Linea 4: cada linea se lee con el metodo readLine().
+Linea 5: Programacion Orientada a Objetos 2026-1.
